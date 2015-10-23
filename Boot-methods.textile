@@ -1,0 +1,16 @@
+Three boot methods available for DebianDog:
+Click on the links for more information.
+
+Never use the same *live* folder name for more DebianDog frugal install on different partitions. Use different folder name for more DebianDog frugal install. You will find information and example boot codes in the links below for each boot method.
+
+1. "DebianDog porteus-boot":https://github.com/DebianDog/Jessie/wiki/Porteus-boot - porteus *initrd1.xz* modded for debian kernel.
+Chose this one if you are familiar with Porteus or Puppy linux.
+Option for encrypted save file.
+
+2. "DebianDog live-boot-2":https://github.com/DebianDog/Jessie/wiki/Live-boot-2 - debian *initrd1.img* created with initramfs-tools-v2.x.
+Chose this one if you are familiar with Debian-Live-Squeeze.
+No encrypted save file option yet.
+
+3. "DebianDog live-boot-3":https://github.com/DebianDog/Jessie/wiki/Live-boot-3 - debian *initrd.img* created with initramfs-tools-v3.x.
+Chose this one if you are familiar with Debian-Live-Wheezy(Jessie).
+Option for encrypted save file or encrypted save partition.
